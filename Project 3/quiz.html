@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="quiz-box">
+            <div class="progress">
+                <span id="question-count">Question 1 of 10</span>
+                <span id="score-count">Score: 0</span>
+            </div>
+            <h2 id="question">Question here</h2>
+            <div id="options"></div>
+            <button id="next-btn">Next →</button>
+        </div>
+
+        <div id="result-box">
+            <h1>Quiz Completed! 🎉</h1>
+            <p>Your Score</p>
+            <h2 id="final-score"></h2>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
